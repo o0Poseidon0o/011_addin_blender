@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "kitcut_pro"
+version = "2.4.0"
+name = "KitCut Pro"
+tagline = "Fast 3D model cutting, print-ready joints & batch STL export"
+maintainer = "KitCut Pro Developers"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+tags = ["Mesh", "Modeling", "Import-Export", "3D View"]
+
+[permissions]
+files = "Import 3D models (STL/OBJ/GLB/FBX) and batch export STL files"
